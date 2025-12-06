@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\Practiacc4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\dominio\\fabricaempleadosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|solutionrelative:dominio\\fabricaempleadosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\dominio\\movimientoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|solutionrelative:dominio\\movimientoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\dominio\\estudioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|solutionrelative:dominio\\estudioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\dominio\\autoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|solutionrelative:dominio\\autoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\categorias\\categoriajunior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\categorias\\categoriajunior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\enum\\estrategianombrecategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\enum\\estrategianombrecategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\enum\\areas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\enum\\areas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\persistencia\\repositories\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|solutionrelative:persistencia\\repositories\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\categorias\\categoriasenior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\categorias\\categoriasenior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\categorias\\categoriasemisenior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\categorias\\categoriasemisenior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\interfaces\\icategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\interfaces\\icategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\estudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\estudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\entidades\\interfaces\\iempleable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC656BF1-CF60-4A25-BA43-18C38E2D2C1C}|Entidades\\Entidades.csproj|solutionrelative:entidades\\interfaces\\iempleable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\dominio\\personaservicecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AD0A4F-D643-421E-985E-43297145CCA2}|Dominio\\Negocio.csproj|solutionrelative:dominio\\personaservicecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\persistencia\\repositories\\estudiorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|solutionrelative:persistencia\\repositories\\estudiorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\persistencia\\repositories\\personarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|solutionrelative:persistencia\\repositories\\personarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|c:\\users\\pc\\source\\repos\\practiacc4\\persistencia\\repositories\\movimientorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E7781A9-7A9A-4395-81F7-49A99DD2B47D}|Persistencia\\Datos.csproj|solutionrelative:persistencia\\repositories\\movimientorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Areas.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Enum\\Areas.cs",
+              "RelativeDocumentMoniker": "Entidades\\Enum\\Areas.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Enum\\Areas.cs",
+              "RelativeToolTip": "Entidades\\Enum\\Areas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T15:27:45.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriaJunior.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Categorias\\CategoriaJunior.cs",
+              "RelativeDocumentMoniker": "Entidades\\Categorias\\CategoriaJunior.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Categorias\\CategoriaJunior.cs",
+              "RelativeToolTip": "Entidades\\Categorias\\CategoriaJunior.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T15:12:15.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EstrategiaNombreCategorias.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Enum\\EstrategiaNombreCategorias.cs",
+              "RelativeDocumentMoniker": "Entidades\\Enum\\EstrategiaNombreCategorias.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Enum\\EstrategiaNombreCategorias.cs",
+              "RelativeToolTip": "Entidades\\Enum\\EstrategiaNombreCategorias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T15:08:17.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FabricaEmpleadosService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\FabricaEmpleadosService.cs",
+              "RelativeDocumentMoniker": "Dominio\\FabricaEmpleadosService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\FabricaEmpleadosService.cs",
+              "RelativeToolTip": "Dominio\\FabricaEmpleadosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:59:49.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Empleado.cs",
+              "RelativeDocumentMoniker": "Entidades\\Empleado.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Empleado.cs",
+              "RelativeToolTip": "Entidades\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:23:37.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AutoService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\AutoService.cs",
+              "RelativeDocumentMoniker": "Dominio\\AutoService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\AutoService.cs",
+              "RelativeToolTip": "Dominio\\AutoService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:49:58.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EstudioService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\EstudioService.cs",
+              "RelativeDocumentMoniker": "Dominio\\EstudioService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\EstudioService.cs",
+              "RelativeToolTip": "Dominio\\EstudioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:57:06.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovimientoService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\MovimientoService.cs",
+              "RelativeDocumentMoniker": "Dominio\\MovimientoService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\MovimientoService.cs",
+              "RelativeToolTip": "Dominio\\MovimientoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:47:17.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriaSenior.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Categorias\\CategoriaSenior.cs",
+              "RelativeDocumentMoniker": "Entidades\\Categorias\\CategoriaSenior.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Categorias\\CategoriaSenior.cs",
+              "RelativeToolTip": "Entidades\\Categorias\\CategoriaSenior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:52:24.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoriaSemiSenior.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Categorias\\CategoriaSemiSenior.cs",
+              "RelativeDocumentMoniker": "Entidades\\Categorias\\CategoriaSemiSenior.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Categorias\\CategoriaSemiSenior.cs",
+              "RelativeToolTip": "Entidades\\Categorias\\CategoriaSemiSenior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T15:14:11.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpleadoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\EmpleadoRepository.cs",
+              "RelativeDocumentMoniker": "Persistencia\\Repositories\\EmpleadoRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\EmpleadoRepository.cs",
+              "RelativeToolTip": "Persistencia\\Repositories\\EmpleadoRepository.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowG0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:22:11.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Estudio.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Estudio.cs",
+              "RelativeDocumentMoniker": "Entidades\\Estudio.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Estudio.cs",
+              "RelativeToolTip": "Entidades\\Estudio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:54:08.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICategoria.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Interfaces\\ICategoria.cs",
+              "RelativeDocumentMoniker": "Entidades\\Interfaces\\ICategoria.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Interfaces\\ICategoria.cs",
+              "RelativeToolTip": "Entidades\\Interfaces\\ICategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:58:53.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PersonaServicecs.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\PersonaServicecs.cs",
+              "RelativeDocumentMoniker": "Dominio\\PersonaServicecs.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Dominio\\PersonaServicecs.cs",
+              "RelativeToolTip": "Dominio\\PersonaServicecs.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:46:09.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IEmpleable.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Interfaces\\IEmpleable.cs",
+              "RelativeDocumentMoniker": "Entidades\\Interfaces\\IEmpleable.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Entidades\\Interfaces\\IEmpleable.cs",
+              "RelativeToolTip": "Entidades\\Interfaces\\IEmpleable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:58:52.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PersonaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\PersonaRepository.cs",
+              "RelativeDocumentMoniker": "Persistencia\\Repositories\\PersonaRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\PersonaRepository.cs",
+              "RelativeToolTip": "Persistencia\\Repositories\\PersonaRepository.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAIwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:12:38.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EstudioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\EstudioRepository.cs",
+              "RelativeDocumentMoniker": "Persistencia\\Repositories\\EstudioRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\EstudioRepository.cs",
+              "RelativeToolTip": "Persistencia\\Repositories\\EstudioRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:12:34.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MovimientoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\MovimientoRepository.cs",
+              "RelativeDocumentMoniker": "Persistencia\\Repositories\\MovimientoRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Practiacc4\\Persistencia\\Repositories\\MovimientoRepository.cs",
+              "RelativeToolTip": "Persistencia\\Repositories\\MovimientoRepository.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAIwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T04:20:13.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

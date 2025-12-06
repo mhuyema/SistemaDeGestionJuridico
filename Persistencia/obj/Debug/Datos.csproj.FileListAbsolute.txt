@@ -1,0 +1,9 @@
+C:\Users\PC\source\repos\Practiacc4\Persistencia\bin\Debug\Persistencia.dll
+C:\Users\PC\source\repos\Practiacc4\Persistencia\bin\Debug\Persistencia.pdb
+C:\Users\PC\source\repos\Practiacc4\Persistencia\bin\Debug\Entidades.dll
+C:\Users\PC\source\repos\Practiacc4\Persistencia\bin\Debug\Entidades.pdb
+C:\Users\PC\source\repos\Practiacc4\Persistencia\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\Practiacc4\Persistencia\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Practiacc4\Persistencia\obj\Debug\Datos.csproj.Up2Date
+C:\Users\PC\source\repos\Practiacc4\Persistencia\obj\Debug\Persistencia.dll
+C:\Users\PC\source\repos\Practiacc4\Persistencia\obj\Debug\Persistencia.pdb
