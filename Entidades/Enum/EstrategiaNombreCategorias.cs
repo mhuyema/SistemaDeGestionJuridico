@@ -8,9 +8,9 @@ namespace SistemaDeGestionJuridico.Entidades
 {
     public enum EstrategiaNombres
     {
-        JUNIOR,
-        SEMISENIOR,
-        SENIOR,
+        JUNIOR=1,
+        SEMISENIOR=2,
+        SENIOR=3,
 
     }
 }

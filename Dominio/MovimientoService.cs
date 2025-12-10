@@ -18,7 +18,7 @@ namespace SistemaDeGestionJuridico.Negocio
                 DB.Guardar(nuevo);
             }
 
-            public List<Movimiento> listarClientes()
+            public List<Movimiento> listarMovimientos()
             {
                 MovimientoRepository DB = new MovimientoRepository();
                 List<Movimiento> MovimientosEnBase = DB.ObtenerTodos();

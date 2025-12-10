@@ -19,7 +19,7 @@
 </head>
 <body>
     <div class="container body-content" style="padding-top: 50px;">
-        <div class="bg-light" style ="padding: 30px; border-radius: 30px; box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);" >
+        <div class="bg-light text-black opacity-75" style ="padding: 30px; border-radius: 30px; box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);" >
             <form runat="server">
                 <asp:ScriptManager runat="server">
                     <Scripts>
@@ -52,25 +52,19 @@
                                 <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
                             </div>
                             <div class="offcanvas-body">
-                                <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-                                    <li class="nav-item">
-                                        <a class="nav-link active" aria-current="page" href="Default.aspx">Inicio</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link active" aria-current="page" href="Login.aspx">Iniciar sesion</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link active" aria-current="page" href="SobreNosotros.aspx">Nuestras Especialidades</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="Contact.aspx">Sobre nosotros</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="FormularioCliente.aspx">Registrate</a>
-                                    </li>
-                                </ul>
+    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="Default.aspx">Inicio</a>
+        </li>
 
-                            </div>
+        <li class="nav-item">
+            <a class="nav-link" href="FormularioCliente.aspx">Registrate</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="Login.aspx">Iniciar Sesion</a> 
+        </li>
+    </ul>
+</div>
                         </div>
                     </div>
                 </nav>

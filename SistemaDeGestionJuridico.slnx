@@ -2,5 +2,5 @@
   <Project Path="Dominio/Negocio.csproj" Id="91ad0a4f-d643-421e-985e-43297145cca2" />
   <Project Path="Entidades/Entidades.csproj" Id="cc656bf1-cf60-4a25-ba43-18c38e2d2c1c" />
   <Project Path="Persistencia/Datos.csproj" Id="4e7781a9-7a9a-4395-81f7-49a99dd2b47d" />
-  <Project Path="Practiacc4/Web.csproj" Id="6393e2c1-e35a-4503-a2cd-45911ae3a154" />
+  <Project Path="SistemaDeGestionJuridico/SistemaDeGestionJuridico.csproj" Id="5b81ea12-7bc6-4645-a784-27fd6a368675" />
 </Solution>

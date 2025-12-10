@@ -17,7 +17,7 @@ namespace SistemaDeGestionJuridico.Negocio
             DB.Guardar(nuevo);
         }
 
-        public List<Estudio> listarClientes()
+        public List<Estudio> listarEstudios()
         {
             EstudioRepository DB = new EstudioRepository();
             List<Estudio> EstudiosEnBase = DB.ObtenerTodos();

@@ -9,17 +9,19 @@ using SistemaDeGestionJuridico.Entidades;
 
 namespace SistemaDeGestionJuridico.Negocio
 {
+
+
+
     public class FabricaEmpleadosService
     {
-        public Empleado RecuperarEmpleado(int id)
+
+
+
+        public void CompletaDatos(Empleado empleado)
         {
-
-
-            EmpleadoRepository recuperador = new EmpleadoRepository();
-            Empleado empleado = recuperador.Get(id);
             switch ((EstrategiaNombres)empleado.IdCategoria)
             {
-                
+
                 case EstrategiaNombres.JUNIOR:
                     CategoriaJunior categoria = new CategoriaJunior();
                     empleado.CategoriaEmpleado = categoria;
@@ -36,7 +38,29 @@ namespace SistemaDeGestionJuridico.Negocio
                 default:
                     throw new Exception("Categoría desconocida");
 
+
             }
+
+            if (Enum.IsDefined(typeof(Areas), empleado.IdArea))
+            {
+                empleado.Area = (Areas)empleado.IdArea;
+            }
+            else
+            {
+                throw new Exception("Area desconocida");
+            }
+
+
+        }
+       
+
+        public Empleado RecuperarEmpleado(int id)
+        {
+
+
+            EmpleadoRepository recuperador = new EmpleadoRepository();
+            Empleado empleado = recuperador.Get(id);
+            CompletaDatos(empleado);
             return empleado;
 
         }

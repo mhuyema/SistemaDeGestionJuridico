@@ -8,9 +8,9 @@ namespace SistemaDeGestionJuridico.Entidades
 {
     public enum Areas
     {
-        ADMINISTRACION,
-        LEGALES,
-        RECURSOSHUMANOS,
+        ADMINISTRACION = 1,
+        LEGALES = 2,
+        RECURSOSHUMANOS= 3,
 
     }
 }

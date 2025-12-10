@@ -42,10 +42,12 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AutoService.cs" />
+    <Compile Include="CategoriaService.cs" />
+    <Compile Include="EmpleadoService.cs" />
     <Compile Include="EstudioService.cs" />
     <Compile Include="FabricaEmpleadosService.cs" />
     <Compile Include="MovimientoService.cs" />
-    <Compile Include="PersonaServicecs.cs" />
+    <Compile Include="PersonaService.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

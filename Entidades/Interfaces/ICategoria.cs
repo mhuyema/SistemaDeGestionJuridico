@@ -12,8 +12,6 @@ namespace SistemaDeGestionJuridico.Entidades
         int Sueldo { get; set; }
         EstrategiaNombres NombreDeJerarquia { get; set; }
 
-        int IdCategoria {  get; set; }
-
 
     }
 }

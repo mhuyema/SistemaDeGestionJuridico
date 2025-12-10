@@ -51,8 +51,8 @@ namespace SistemaDeGestionJuridico.Entidades
             try { 
                 using (var conexion = new AccesoDatos().obtenerConexion()) 
                 {
-                    string consulta = "INSERT INTO EMPLEADO(email,direccion,telefono,nombre,apellido,dni,fecha_alta, id_categoria)" +
-                        "VALUES(@email,@direccion,@telefono,@nombre,@apellido,@dni,@fecha_alta, @id_categoria)";
+                    string consulta = "INSERT INTO EMPLEADO(email,direccion,telefono,nombre,apellido,dni,fecha_alta, id_categoria,, id_area)" +
+                        "VALUES(@email,@direccion,@telefono,@nombre,@apellido,@dni,@fecha_alta, @id_categoria,@id_area)";
                     SqlCommand comando = new SqlCommand(consulta,conexion);
                     comando.Parameters.AddWithValue("@email", Empleado.Email);
                     comando.Parameters.AddWithValue("@direccion", Empleado.Direccion);
@@ -62,6 +62,8 @@ namespace SistemaDeGestionJuridico.Entidades
                     comando.Parameters.AddWithValue("@dni", Empleado.Dni);
                     comando.Parameters.AddWithValue("@fecha_alta", Empleado.FechaAlta);
                     comando.Parameters.AddWithValue("@id_categoria", Empleado.IdCategoria);
+                    comando.Parameters.AddWithValue("@id_area", Empleado.IdArea);
+
                     comando.ExecuteNonQuery();
                 }
                 
@@ -106,6 +108,7 @@ namespace SistemaDeGestionJuridico.Entidades
                         "dni =@dni," +
                         "fecha_alta = @fecha_alta," +
                         " id_categoria = @id_categoria " +
+                        "id_area = @id_area"+
                         "WHERE id_empleado = @id";
                     SqlCommand comando = new SqlCommand(consulta, conexion);
                     comando.Parameters.AddWithValue("@id", Empleado.Id);
@@ -117,6 +120,7 @@ namespace SistemaDeGestionJuridico.Entidades
                     comando.Parameters.AddWithValue("@dni", Empleado.Dni);
                     comando.Parameters.AddWithValue("@fecha_alta", Empleado.FechaAlta);
                     comando.Parameters.AddWithValue("@id_categoria", Empleado.IdCategoria);
+                    comando.Parameters.AddWithValue("@id_area", Empleado.IdArea);
                     comando.ExecuteNonQuery();
 
 
@@ -138,7 +142,7 @@ namespace SistemaDeGestionJuridico.Entidades
         public List<Empleado> ObtenerTodos()
         {
             var listaDeEmpleados = new List<Empleado>();
-            string consulta = " SELECT email,direccion,telefono,nombre,apellido,dni,fecha_alta, id_categoria FROM EMPLEADO";
+            string consulta = " SELECT email,direccion,telefono,nombre,apellido,dni,fecha_alta, id_categoria, id_area FROM EMPLEADO";
 
             try
             {

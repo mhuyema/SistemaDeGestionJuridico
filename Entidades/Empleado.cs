@@ -10,13 +10,14 @@ namespace SistemaDeGestionJuridico.Entidades
 {
     public class Empleado: Persona
     {
-        int Sueldo {  get; set; }
-        Areas Area {  get; set; }
+        public int Sueldo {  get; set; }
+        public Areas Area {  get; set; }
 
         public ICategoria CategoriaEmpleado { get; set; }
 
         public int IdCategoria{get; set; }
 
+        public int IdArea {  get; set; }
 
     }
 }

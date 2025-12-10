@@ -12,13 +12,13 @@ namespace SistemaDeGestionJuridico.Negocio
     {
 
 
-        public void GuardarMovimiento(Auto nuevo)
+        public void GuardarAuto(Auto nuevo)
         {
             AutoRepository DB = new AutoRepository();
             DB.Guardar(nuevo);
         }
 
-        public List<Auto> listarClientes()
+        public List<Auto> listarAutos()
         {
             AutoRepository DB = new AutoRepository();
             List<Auto> MovimientosEnBase = DB.ObtenerTodos();

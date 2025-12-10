@@ -10,12 +10,12 @@ namespace SistemaDeGestionJuridico.Entidades
     public class CategoriaJunior : ICategoria
     {
 
-        public string Nombre { get; set; }
         public int Sueldo { get; set; }
 
         public EstrategiaNombres NombreDeJerarquia { get; set; }
 
-        public int IdCategoria { get; set; }
+        public int IdCategoria {  get; set; }
+
 
         public CategoriaJunior() { }
     }
