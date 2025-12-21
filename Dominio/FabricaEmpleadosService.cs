@@ -24,14 +24,24 @@ namespace SistemaDeGestionJuridico.Negocio
 
                 case EstrategiaNombres.JUNIOR:
                     CategoriaJunior categoria = new CategoriaJunior();
+                    categoria.NombreDeJerarquia = EstrategiaNombres.JUNIOR;
+                    categoria.Sueldo = 50000;
+                    categoria.IdCategoria = empleado.IdCategoria;
                     empleado.CategoriaEmpleado = categoria;
                     break;
                 case EstrategiaNombres.SEMISENIOR:
                     CategoriaSemiSenior categoria2 = new CategoriaSemiSenior();
+                    categoria2.NombreDeJerarquia = EstrategiaNombres.SEMISENIOR;
+                    categoria2.IdCategoria = empleado.IdCategoria;
+                    categoria2.Sueldo = 60000;
                     empleado.CategoriaEmpleado = categoria2;
                     break;
                 case EstrategiaNombres.SENIOR:
                     CategoriaSenior categoria3 = new CategoriaSenior();
+                    categoria3.NombreDeJerarquia = EstrategiaNombres.SENIOR;
+                    categoria3.Sueldo = 100000;
+                    categoria3.IdCategoria = empleado.IdCategoria;
+
                     empleado.CategoriaEmpleado = categoria3;
                     break;
 
@@ -63,6 +73,16 @@ namespace SistemaDeGestionJuridico.Negocio
             CompletaDatos(empleado);
             return empleado;
 
+        }
+
+        public List <Empleado> RecuperarTodosPorIdEstudio(int id)
+        {
+            EmpleadoRepository service = new EmpleadoRepository();
+            List <Empleado> empleados = service.ObtenerTodosAPartirDelEstudio(id);
+
+
+
+            return empleados;
         }
     }
 }

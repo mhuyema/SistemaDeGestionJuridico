@@ -12,6 +12,9 @@ namespace SistemaDeGestionJuridico.Entidades
         public int IdEstudio {  get; set; }
 
         public string Nombre {  get; set; }
+
+        public int userManager {  get; set; }
+
         public List <ICase> Casos { get; set; }
 
         public List <IPersonaRegistrable> Clientes { get; set; }

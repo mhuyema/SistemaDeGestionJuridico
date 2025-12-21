@@ -9,7 +9,7 @@ namespace SistemaDeGestionJuridico.Datos
     public  interface IRepository<T>
     {
         T Get(int id);
-        void Guardar(T entity);
+        int Guardar(T entity);
 
         void Borrar(int id);
 

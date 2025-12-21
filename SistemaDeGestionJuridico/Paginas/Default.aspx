@@ -13,8 +13,7 @@
             <section class="col-md-4" aria-labelledby="gettingStartedTitle">
                 <h2 id="gettingStartedTitle">Getting started</h2>
                 <p>
-                    ASP.NET Web Forms lets you build dynamic websites using a familiar drag-and-drop, event-driven model.
-                A design surface and hundreds of controls and components let you rapidly build sophisticated, powerful UI-driven sites with data access.
+                    Digi Estudio es una plataforma web integral diseñada para centralizar y optimizar la administración de estudios jurídicos. Nuestra herramienta permite a los profesionales gestionar expedientes, organizar la cartera de clientes y coordinar las tareas del equipo en tiempo real, transformando la burocracia diaria en un flujo de trabajo ágil y digital.
                 </p>
                 <p>
                     <a class="btn btn-default" href="https://go.microsoft.com/fwlink/?LinkId=301948">Learn more &raquo;</a>
@@ -23,7 +22,7 @@
             <section class="col-md-4" aria-labelledby="librariesTitle">
                 <h2 id="librariesTitle">Get more libraries</h2>
                 <p>
-                    NuGet is a free Visual Studio extension that makes it easy to add, remove, and update libraries and tools in Visual Studio projects.
+                    El mundo cambia constantemente y es importante actualizarse.
                 </p>
                 <p>
                     <a class="btn btn-default" href="https://go.microsoft.com/fwlink/?LinkId=301949">Learn more &raquo;</a>

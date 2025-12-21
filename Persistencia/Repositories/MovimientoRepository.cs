@@ -43,11 +43,11 @@ namespace SistemaDeGestionJuridico.Datos
             catch (Exception) { throw; }
         }
 
-        public void Guardar(Movimiento mov)
+        public int Guardar(Movimiento mov)
         {
             try
             {
-                string consulta = "INSERT INTO MOVIMIENTO(descripcion,id_auto,tipo_movimiento,fecha) VALUES (@descripcion,@tipo_movimiento,@fecha,@id_auto)";
+                string consulta = "INSERT INTO MOVIMIENTO(descripcion,id_auto,tipo_movimiento,fecha) VALUES (@descripcion,@tipo_movimiento,@fecha,@id_auto); SELECT SCOPE_IDENTITY()";
                 using (var conexion = new AccesoDatos().obtenerConexion())
                 {
                     SqlCommand comando = new SqlCommand(consulta, conexion);
@@ -55,7 +55,8 @@ namespace SistemaDeGestionJuridico.Datos
                     comando.Parameters.AddWithValue("@tipo_movimiento", mov.TipoDeMovimiento);
                     comando.Parameters.AddWithValue("@fecha", mov.Fecha);
                     comando.Parameters.AddWithValue("@id_auto", mov.IdAuto);
-                    comando.ExecuteNonQuery();
+                    int id = Convert.ToInt32(comando.ExecuteScalar());
+                    return id;
                 }
             }
             catch { throw; }

@@ -19,26 +19,29 @@ namespace SistemaDeGestionJuridico
 
         protected void EnviarLogin_Click(object sender, EventArgs e)
         {
-                string user = emailText.Text;
-                string pass = contraseña.Text;
-                if (!string.IsNullOrEmpty(user) && !string.IsNullOrEmpty(pass))
-                    {
-                    User usuario = new User(user, pass);
-                    UserRepository usuarioRepository = new UserRepository();
-                    if (usuarioRepository.IniciarSesion(usuario))
-                    {
-                        Session.Add("usuario", usuario);
-                        Response.Redirect("MiProfile.aspx", false);
-                    }
-                    else
-                    {
+            string user = emailText.Text;
+            string pass = contraseña.Text;
+            if (!string.IsNullOrEmpty(user) && !string.IsNullOrEmpty(pass))
+            {
+                User usuario = new User(user, pass);
+                UserRepository usuarioRepository = new UserRepository();
+                if (usuarioRepository.IniciarSesion(usuario))
+                {
+                    Session.Add("usuario", usuario);
+                    EstudioRepository service = new EstudioRepository();
+                    Estudio EstudioLigado = service.GetPorUserManager(usuario.Id);
+                    Session.Add("SesionDeEstudio", EstudioLigado);
+                    Response.Redirect("MiProfile.aspx", false);
+                }
+                else
+                {
                     LabelError.Text = "Contraseña o email incorrectos, vuelva a intentarlo";
                     LabelError.Visible = true;
 
-                    }
-
-
                 }
+
+
             }
         }
-    } 
+    }
+}

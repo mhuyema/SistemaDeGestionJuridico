@@ -12,8 +12,8 @@
         </address>
 
         <address>
-            <strong>Support:</strong>   <a href="mailto:Support@example.com">Support@example.com</a><br />
-            <strong>Marketing:</strong> <a href="mailto:Marketing@example.com">Marketing@example.com</a>
+            <strong>Support:</strong>   <a href="mailto:Supportdigiestudio@example.com">soportedigiestudio@gmail.com</a><br />
+            <strong>Marketing:</strong> <a href="mailto:Marketing@example.com">marketingestudio@gmail.com</a>
         </address>
     </main>
 </asp:Content>

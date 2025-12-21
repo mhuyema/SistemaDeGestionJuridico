@@ -21,14 +21,24 @@ namespace SistemaDeGestionJuridico
         {
             string email = emailIngresado.Text;
             string pass = passIngresada.Text;
-            User usuario = new User(email,pass);
+            bool esAdmin = EsAdmin.Checked;
+            User usuario = new User(email, pass,esAdmin);
             UserRepository usuarioRepository = new UserRepository();
-            usuarioRepository.Registrarusuario(usuario);
-            Session.Add("usuario", usuario);
-            Response.Redirect("MiProfile", false);
+            if (!usuarioRepository.ExisteEmail(usuario.Usuario))
+            {
+                var Idusuario = usuarioRepository.Registrarusuario(usuario);
+                usuario.Id = Idusuario;
+                Session.Add("usuario", usuario);
+                Response.Redirect("Bienvenida.aspx", false);
+            }
+            else
+            {
+                LabelError.Text = "Este usuario ya esta registrado, por favor inicie sesion";
+                AlertError.Visible = true;
+                LabelError.Visible = true;
 
 
-
+            }
         }
     }
 }

@@ -18,7 +18,7 @@ namespace SistemaDeGestionJuridico.Entidades
         public string TipoDeMovimiento { get; set; }
 
 
-
+        //patron state para los cambios de movimiento de la clase segun la etapa del proceso donde este.
 
     }
 }

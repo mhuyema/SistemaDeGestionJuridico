@@ -22,3 +22,27 @@ textarea {
         padding: 10px;
     }
 }
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1), 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-grande {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.img-perfil-chica {
+    width: 15px;
+    height: 15px;
+    object-fit: cover; /* Mantiene la proporción de la imagen */
+    border-radius: 50%; /* Opcional: la hace redonda */
+}
+
+.avatar-navbar {
+    /* Define un tamaño fijo para que no sea enorme */
+    width: 10px;
+    height: 10px;
+    /* Asegura que la imagen no se distorsione al ajustarse al tamaño */
+    object-fit: cover;
+    /* Le da un pequeño margen para que se separe de los otros elementos del navbar */
+    margin-top: -5px;
+}

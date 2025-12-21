@@ -4,7 +4,7 @@
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
 
-    <div class="card border-dark mb-10" style="max-width: 18rem; align-content: center;">
+    <div class="card border-dark mb-10" style="max-width:  50rem; align-content: center;">
         <div class="card-header">Iniciar Sesion</div>
         <div class="card-body">
             <h5 class="card-title">Bienvenido</h5>

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static System.Net.WebRequestMethods;
 
 namespace SistemaDeGestionJuridico.Entidades
 {
@@ -11,6 +12,7 @@ namespace SistemaDeGestionJuridico.Entidades
         USER = 1,
         ADMIN = 2,
     }
+
     public class User
     {
 
@@ -20,11 +22,14 @@ namespace SistemaDeGestionJuridico.Entidades
 
         public TipoUsuario tipoUsuario {get; set;}
 
-        public User(string user, string pass) 
+        public string RutaImagenperfil {  get; set;}
+
+        public User(string user, string pass, bool usuario = false, string RutaImagenDefault = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbMb-7jrS0YO3YQw2yvQcNVxVKJolZqdUx7Q&s") 
         {
             Usuario = user;
             Pass = pass;
-
+            tipoUsuario = usuario ? TipoUsuario.ADMIN : TipoUsuario.USER;
+            RutaImagenperfil = RutaImagenDefault;
 
         }
 

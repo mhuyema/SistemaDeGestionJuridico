@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace SistemaDeGestionJuridico.Datos
 {
-    public class EstudioRepository: IRepository<Estudio>
+    public class EstudioRepository : IRepository<Estudio>
     {
 
         public Estudio Get(int id)
@@ -29,7 +29,43 @@ namespace SistemaDeGestionJuridico.Datos
                         {
                             estudiojuridico.IdEstudio = (int)lector["id_estudio"];
                             estudiojuridico.Nombre = (string)lector["nombre"];
-                            
+                            estudiojuridico.userManager = (int)lector["user_manager_id"];
+
+
+                        }
+                        lector.Close();
+
+                    }
+                    else
+
+                    {
+                        return null;
+                    }
+                }
+            }
+            catch (Exception) { throw; }
+            return estudiojuridico;
+        }
+
+        public Estudio GetPorUserManager(int id)
+        {
+
+            Estudio estudiojuridico = new Estudio();
+
+            try
+            {
+                using (var conexion = new AccesoDatos().obtenerConexion())
+                {
+                    string consulta = "SELECT * from ESTUDIO WHERE user_manager_id = @id";
+                    SqlCommand comando = new SqlCommand(consulta, conexion);
+                    comando.Parameters.AddWithValue("@id", id);
+                    SqlDataReader lector = comando.ExecuteReader();
+                    if (lector.Read())
+                    {
+                        {
+                            estudiojuridico.IdEstudio = (int)lector["id_estudio"];
+                            estudiojuridico.Nombre = (string)lector["nombre"];
+
 
                         }
                         lector.Close();
@@ -47,17 +83,38 @@ namespace SistemaDeGestionJuridico.Datos
         }
 
 
-        public void Guardar(Estudio nuevoEstudio)
+        public int Guardar(Estudio nuevoEstudio)
         {
             try
             {
                 using (var conexion = new AccesoDatos().obtenerConexion())
                 {
-                    SqlCommand comando = new SqlCommand("INSERT INTO ESTUDIO (nombre) VALUES (@nombre)", conexion);
+                    SqlCommand comando = new SqlCommand("INSERT INTO ESTUDIO (nombre, user_manager_id) VALUES (@nombre, @user);SELECT SCOPE_IDENTITY()", conexion);
 
+                    comando.Parameters.AddWithValue("@user", nuevoEstudio.userManager);
                     comando.Parameters.AddWithValue("@nombre", nuevoEstudio.Nombre);
 
-                    comando.ExecuteNonQuery();
+                    int id = Convert.ToInt32(comando.ExecuteScalar());
+                    return id;
+                }
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+        }
+        public int GuardarYRetornarID(Estudio nuevoEstudio)
+        {
+            try
+            {
+                using (var conexion = new AccesoDatos().obtenerConexion())
+                {
+                    SqlCommand comando = new SqlCommand("INSERT INTO ESTUDIO (nombre, user_manager_id) VALUES (@nombre, @user); SELECT SCOPE_IDENTITY()", conexion);
+
+                    comando.Parameters.AddWithValue("@user", nuevoEstudio.userManager);
+                    comando.Parameters.AddWithValue("@nombre", nuevoEstudio.Nombre);
+                    int idGenerado =Convert.ToInt32(comando.ExecuteScalar());
+                    return idGenerado;
                 }
             }
             catch (Exception)
@@ -90,10 +147,10 @@ namespace SistemaDeGestionJuridico.Datos
                 using (var conexion = new AccesoDatos().obtenerConexion())
                 {
                     string consulta = "UPDATE ESTUDIO SET nombre = @nombre WHERE id_estudio = @id";
-                    SqlCommand comando = new SqlCommand(consulta, conexion); 
-                   comando.Parameters.AddWithValue("@nombre", valor.Nombre);
-                   comando.Parameters.AddWithValue("@id", valor.IdEstudio);
-                     comando.ExecuteNonQuery();
+                    SqlCommand comando = new SqlCommand(consulta, conexion);
+                    comando.Parameters.AddWithValue("@nombre", valor.Nombre);
+                    comando.Parameters.AddWithValue("@id", valor.IdEstudio);
+                    comando.ExecuteNonQuery();
                 }
             }
             catch (Exception) { throw; }
@@ -121,7 +178,7 @@ namespace SistemaDeGestionJuridico.Datos
                         Estudio estudio = new Estudio();
                         estudio.IdEstudio = (int)lector["id_estudio"];
                         estudio.Nombre = (string)lector["nombre"];
-                 
+
                         listaDeEstudios.Add(estudio);
 
                     }

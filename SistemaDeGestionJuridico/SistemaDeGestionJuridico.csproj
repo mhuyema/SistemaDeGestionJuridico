@@ -99,7 +99,23 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Images\2.png" />
+    <Content Include="Images\3.png" />
+    <Content Include="Images\4.png" />
+    <Content Include="Images\5.png" />
+    <Content Include="Images\ALTACLIENTE.png" />
+    <Content Include="Images\ContratarEmpleado.png" />
+    <Content Include="Images\estudioJuridicoNuevo.png" />
+    <Content Include="Images\1.png" />
+    <Content Include="Images\LISTARCLIENTES.png" />
+    <Content Include="Images\nuevoestudioJuridico.png" />
+    <Content Include="Images\VEREMPLEADOS.png" />
+    <Content Include="Paginas\AltaEstudio.aspx" />
+    <Content Include="Paginas\Bienvenida.aspx" />
+    <Content Include="Paginas\PanelMiEstudio.aspx" />
     <Content Include="Paginas\About.aspx" />
+    <Content Include="Paginas\AltaCliente.aspx" />
+    <Content Include="Paginas\AltaEmpleado.aspx" />
     <Content Include="Paginas\Contact.aspx" />
     <Content Include="Content\bootstrap-grid.css" />
     <Content Include="Content\bootstrap-grid.min.css" />
@@ -122,9 +138,19 @@
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Paginas\Home.aspx" />
+    <Content Include="Paginas\AltaCasos.aspx" />
     <Content Include="Paginas\Login.aspx" />
     <Content Include="Paginas\MiProfile.aspx" />
+    <Content Include="Paginas\PanelCasos.aspx" />
+    <Content Include="Paginas\PanelClientes.aspx" />
+    <Content Include="Paginas\PanelEmpleados.aspx" />
+    <Content Include="Paginas\PerfilAuto.aspx" />
+    <Content Include="Paginas\PerfilEmpleado.aspx" />
     <Content Include="Paginas\Registrate.aspx" />
+    <Content Include="Paginas\VistaDeCasos.aspx" />
+    <Content Include="Paginas\VistaDeClientes.aspx" />
+    <Content Include="Paginas\PerfilCliente.aspx" />
+    <Content Include="Paginas\VistaDeEmpleados.aspx" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
     <Content Include="Scripts\bootstrap.esm.js" />
@@ -188,6 +214,27 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="Paginas\AltaEstudio.aspx.cs">
+      <DependentUpon>AltaEstudio.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\AltaEstudio.aspx.designer.cs">
+      <DependentUpon>AltaEstudio.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Bienvenida.aspx.cs">
+      <DependentUpon>Bienvenida.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Bienvenida.aspx.designer.cs">
+      <DependentUpon>Bienvenida.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\PanelMiEstudio.aspx.cs">
+      <DependentUpon>PanelMiEstudio.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PanelMiEstudio.aspx.designer.cs">
+      <DependentUpon>PanelMiEstudio.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Paginas\About.aspx.cs">
       <DependentUpon>About.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -196,6 +243,20 @@
       <DependentUpon>About.aspx</DependentUpon>
     </Compile>
     <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Paginas\AltaCliente.aspx.cs">
+      <DependentUpon>AltaCliente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\AltaCliente.aspx.designer.cs">
+      <DependentUpon>AltaCliente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\AltaEmpleado.aspx.cs">
+      <DependentUpon>AltaEmpleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\AltaEmpleado.aspx.designer.cs">
+      <DependentUpon>AltaEmpleado.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Paginas\Contact.aspx.cs">
       <DependentUpon>Contact.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -220,6 +281,13 @@
     <Compile Include="Paginas\Home.aspx.designer.cs">
       <DependentUpon>Home.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Paginas\AltaCasos.aspx.cs">
+      <DependentUpon>AltaCasos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\AltaCasos.aspx.designer.cs">
+      <DependentUpon>AltaCasos.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Paginas\Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -233,6 +301,69 @@
     </Compile>
     <Compile Include="Paginas\MiProfile.aspx.designer.cs">
       <DependentUpon>MiProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\PanelCasos.aspx.cs">
+      <DependentUpon>PanelCasos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PanelCasos.aspx.designer.cs">
+      <DependentUpon>PanelCasos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\PanelClientes.aspx.cs">
+      <DependentUpon>PanelClientes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PanelClientes.aspx.designer.cs">
+      <DependentUpon>PanelClientes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\PanelEmpleados.aspx.cs">
+      <DependentUpon>PanelEmpleados.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PanelEmpleados.aspx.designer.cs">
+      <DependentUpon>PanelEmpleados.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\PerfilAuto.aspx.cs">
+      <DependentUpon>PerfilAuto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PerfilAuto.aspx.designer.cs">
+      <DependentUpon>PerfilAuto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\PerfilEmpleado.aspx.cs">
+      <DependentUpon>PerfilEmpleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PerfilEmpleado.aspx.designer.cs">
+      <DependentUpon>PerfilEmpleado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\VistaDeCasos.aspx.cs">
+      <DependentUpon>VistaDeCasos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\VistaDeCasos.aspx.designer.cs">
+      <DependentUpon>VistaDeCasos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\VistaDeClientes.aspx.cs">
+      <DependentUpon>VistaDeClientes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\VistaDeClientes.aspx.designer.cs">
+      <DependentUpon>VistaDeClientes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\PerfilCliente.aspx.cs">
+      <DependentUpon>PerfilCliente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PerfilCliente.aspx.designer.cs">
+      <DependentUpon>PerfilCliente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\VistaDeEmpleados.aspx.cs">
+      <DependentUpon>VistaDeEmpleados.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\VistaDeEmpleados.aspx.designer.cs">
+      <DependentUpon>VistaDeEmpleados.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Paginas\Registrate.aspx.cs">
@@ -266,6 +397,7 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
+    <Folder Include="Images\Perfil\" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />

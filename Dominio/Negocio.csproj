@@ -49,6 +49,7 @@
     <Compile Include="MovimientoService.cs" />
     <Compile Include="PersonaService.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SeguridadService.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Entidades\Entidades.csproj">

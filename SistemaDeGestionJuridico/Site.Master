@@ -48,14 +48,21 @@
                 <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item"><a class="nav-link" runat="server" href="~/Paginas/Home.aspx">Inicio</a></li>
-                        <li class="nav-item"><a class="nav-link" runat="server" href="~/Paginas/MiProfile.aspx">Perfil</a></li>
+                        <li class="nav-item"><a id="Perfil" class="nav-link" visible="false" runat="server" href="~/Paginas/MiProfile.aspx">Perfil</a></li>
+                        <li class="nav-item ms-3"><a runat="server" id="MiEstudio" href="~/Paginas/PanelMiEstudio.aspx" class="nav-link" visible="false">Mi estudio </a></li>
                         <li class="nav-item"><a class="nav-link" runat="server" href="~/Paginas/About.aspx">Acerca de</a></li>
                         <li class="nav-item"><a class="nav-link" runat="server" href="~/Paginas/Contact">Contacto</a></li>
-                        <li class ="nav-item ms-5"><input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search" /></li>
-                        <li class ="nav-item ms-3"><button class="btn btn-primary" type="submit">Buscar</button></li>
+                        <li class="nav-item ms-5">
+                            <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search" /></li>
+                        <li class="nav-item ms-3">
+                            <button class="btn btn-primary" type="submit">Buscar</button></li>
 
                         <li class="nav-item ms-auto ms-3"><a runat="server" href="~/Paginas/Registrate.aspx" class="btn btn-primary">Registrate</a></li>
-                        <li class="nav-item ms-3"><a runat="server" href="~/Paginas/Login.aspx" class="btn btn-primary ">Iniciar Sesion</a></li>
+                        <li class="nav-item ms-3"><a runat="server" id="Login" href="~/Paginas/Login.aspx" class="btn btn-primary " visible="true">Iniciar Sesion</a></li>      
+                        <li class="nav-item ms-3">
+                            <asp:Button ID="CerrarSesion" runat="server" Text="Cerrar sesion" class="btn btn-primary" OnClick="CerrarSesion_Click" Visible="false" /></li>
+                        <li class="nav-item ms-3">
+                            <asp:Image ID="ImagenPerfil"  style ="height: 40px; width: 40px; object-fit:cover; border-radius: 50%;" runat="server" />
                     </ul>
                 </div>
             </div>

@@ -47,13 +47,13 @@ namespace SistemaDeGestionJuridico.Datos
             return auto;
         }
 
-        public void Guardar(Auto auto) 
+        public int Guardar(Auto auto) 
         {
             try { 
                 using(var conexion = new AccesoDatos().obtenerConexion()) 
                 {
 
-                    string consulta = "INSERT INTO AUTO(id_cliente,numero_de_expediente,descripcion,juzgado_o_tribunal,nombre,id_empleado_responsable) VALUES (@id_cliente,@numero_de_expediente,@descripcion,@juzgado_o_tribunal,@nombre,@id_empleado_responsable)";
+                    string consulta = "INSERT INTO AUTO(id_cliente,numero_de_expediente,descripcion,juzgado_o_tribunal,nombre,id_empleado_responsable) VALUES (@id_cliente,@numero_de_expediente,@descripcion,@juzgado_o_tribunal,@nombre,@id_empleado_responsable); SELECT SCOPE_IDENTITY()";
 
                     SqlCommand comando = new SqlCommand(consulta, conexion);
                     comando.Parameters.AddWithValue("@id_cliente", auto.IdCliente);
@@ -63,8 +63,8 @@ namespace SistemaDeGestionJuridico.Datos
                     comando.Parameters.AddWithValue("@nombre", auto.Nombre);
                     comando.Parameters.AddWithValue("@id_empleado_responsable", auto.idResponsable);
 
-                    comando.ExecuteNonQuery();
-
+                    int id = Convert.ToInt32(comando.ExecuteScalar());
+                    return id;
 
                 }            
             }catch (Exception) { throw; }
@@ -130,6 +130,45 @@ namespace SistemaDeGestionJuridico.Datos
                 {
 
                     SqlCommand comando = new SqlCommand(consulta, conexion);
+                    SqlDataReader lector = comando.ExecuteReader();
+
+                    while (lector.Read())
+                    {
+                        Auto auto = new Auto();
+                        auto.IdAuto = (int)lector["id_auto"];
+                        auto.DescripcionGeneral = (string)lector["descripcion"];
+                        auto.IdCliente = (int)lector["id_cliente"];
+                        auto.JuzgadoOTribunal = (string)lector["juzgado_o_tribunal"];
+                        auto.Nombre = (string)lector["nombre"];
+                        auto.idResponsable = (int)lector["id_empleado_responsable"];
+                        auto.NumeroDeExpediente = (string)lector["numero_de_expediente"];
+
+                        listaDeAutos.Add(auto);
+
+                    }
+                    lector.Close();
+
+
+                }
+            }
+            catch (Exception) { throw; }
+            return listaDeAutos;
+
+
+        }
+
+        public List<Auto> ObtenerTodosPorIDUSER(int id)
+        {
+            var listaDeAutos = new List<Auto>();
+            string consulta = " SELECT id_auto,id_cliente,numero_de_expediente,descripcion,juzgado_o_tribunal,nombre,id_empleado_responsable FROM AUTO WHERE id_empleado_responsable = @id";
+
+            try
+            {
+                using (var conexion = new AccesoDatos().obtenerConexion())
+                {
+
+                    SqlCommand comando = new SqlCommand(consulta, conexion);
+                    comando.Parameters.AddWithValue("@id", id);
                     SqlDataReader lector = comando.ExecuteReader();
 
                     while (lector.Read())
